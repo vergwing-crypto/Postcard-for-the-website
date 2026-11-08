@@ -28,7 +28,7 @@ body {
   transform-origin: center center;
   -webkit-animation: cardIn 1s alternate cubic-bezier(0.87, -0.41, 0.19, 1.44);
   animation: cardIn 1s alternate cubic-bezier(0.87, -0.41, 0.19, 1.44);
-  z-index: 11;
+  z-index: 10;
 }
 @media (max-width: 700px) {
   .card {
