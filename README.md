@@ -2,14 +2,14 @@
 
 Demo: https://postcard-for-the-website.netlify.app/
 
-# Technology
+## Technology
 
 - React
 - JavaScript / TypeScript
 - CSS / адаптивная вёрстка
 - Netlify
 
-# What's done
+## What's done
 
 - Adaptive layout
 - Animations / interactive elements
