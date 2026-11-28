@@ -1,6 +1,6 @@
 # Интерактивная открытка
 
-Демо: [https://thunderous-buttercream-132cc3.netlify.app/](https://postcard-for-the-website.netlify.app/)
+Демо: https://postcard-for-the-website.netlify.app/
 
 ## Технологии
 - React
