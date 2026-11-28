@@ -1,16 +1,18 @@
-# Интерактивная открытка
+# Interactive postcard
 
-Демо: https://postcard-for-the-website.netlify.app/
+Demo: https://postcard-for-the-website.netlify.app/
 
-## Технологии
+# Technology
+
 - React
 - JavaScript / TypeScript
 - CSS / адаптивная вёрстка
 - Netlify
 
-## Что сделано
-- Адаптивная вёрстка
-- Анимации / интерактивные элементы
-- Деплой на Netlify
+# What's done
+
+- Adaptive layout
+- Animations / interactive elements
+- Deploy on Netlify# Интерактивная открытка
 
 <img width="1366" height="768" alt="изображение" src="https://github.com/user-attachments/assets/383b76cf-54a9-4732-9cfb-eb1a1cb62691" />
